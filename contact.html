@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Me | Riya Anil</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sidebar-layout">
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <h2>Riya Anil</h2>
+      <a href="index.html">Welcome</a>
+      <a href="about.html">About Me</a>
+      <a href="education.html">Education</a>
+      <a href="projects.html">Projects</a>
+      <a href="certificates.html">Certificates</a>
+      <a href="skills.html" class="active">Skills</a>
+      <a href="internship.html" class="active">Internship</a>
+
+      <a href="contact.html" class="active">Contact Me</a>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+      <h1>Contact Me</h1>
+      <p class="subtitle">Let’s get in touch </p>
+
+      <div class="page-content">
+        <p><strong>Email:</strong> <a href="mailto:riyaanil2005@gmail.com">riyaanil2005@gmail.com</a></p>
+        <p class="no"><strong>Phone:</strong> 8951920053</p>
+      </div>
+
+      <h2 style="margin-top: 30px;">Send a Message</h2>
+      <form onsubmit="return submitForm()">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    function submitForm() {
+      alert("✅ Thank you! Your message has been sent.");
+      return false; // prevent real submission
+    }
+  </script>
+</body>
+</html>
